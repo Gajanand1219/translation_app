@@ -8,6 +8,7 @@ from langdetect import detect
 logger = logging.getLogger(__name__)
 
 # User provided token
+HF_TOKEN = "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"
 
 # Language mapping from codes to full names for the prompt
 LANG_MAP = {
