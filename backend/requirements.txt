@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+pydantic
+huggingface_hub
+llama-cpp-python
+langdetect
+deep-translator
